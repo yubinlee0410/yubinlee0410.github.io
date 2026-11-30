@@ -52,7 +52,7 @@ window.PUBLICATIONS = [
     "venue": "ink",
     "doi": "10.1093/jleuko/qiaf039",
     "url": "https://doi.org/10.1093/jleuko/qiaf039",
-    "citations": 30
+    "citations": 31
   },
   {
     "id": "the-postbiotic-lactobacillus-kunkeei-nchbl-003-a-2025",
@@ -74,7 +74,7 @@ window.PUBLICATIONS = [
     "venue": "ink",
     "doi": "10.34133/research.0365",
     "url": "https://doi.org/10.34133/research.0365",
-    "citations": 66
+    "citations": 67
   },
   {
     "id": "sars-cov-2-net-2021",
@@ -107,7 +107,7 @@ window.PUBLICATIONS = [
     "venue": "ink",
     "doi": "10.7150/thno.51756",
     "url": "https://doi.org/10.7150/thno.51756",
-    "citations": 84
+    "citations": 86
   },
   {
     "id": "neutrophil-derived-extracellular-vesicles-proinf-2020",
@@ -118,6 +118,6 @@ window.PUBLICATIONS = [
     "venue": "ink",
     "doi": "10.2139/ssrn.3571290",
     "url": "https://doi.org/10.2139/ssrn.3571290",
-    "citations": 1
+    "citations": 0
   }
 ];
